@@ -378,8 +378,6 @@ img, svg { display: block; max-width: 100%; }
   .service-cta { align-self: stretch; }
   .footer-main { grid-template-columns: repeat(2, 1fr); gap: 24px 18px; }
   .footer-bottom { flex-direction: column; gap: 4px; }
-  .floating-whatsapp { position: fixed; z-index: 11; right: 16px; bottom: 16px; display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 8px; border: 2px solid #fff; border-radius: 999px; background: #087a39; box-shadow: 0 4px 18px rgba(0,0,0,.2); color: #fff; padding: 0 19px; font-weight: 800; text-decoration: none; }
-  .floating-whatsapp:hover { background: #065e2c; color: #fff; }
 }
 @media (max-width: 759.98px) {
   .brand-carousel { overflow: hidden; touch-action: auto; }

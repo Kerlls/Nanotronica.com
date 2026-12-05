@@ -1,5 +1,4 @@
 const WHATSAPP_NUMBER = '50670041155';
-const PRIVACY_POLICY_VERSION = '2026-12-05';
 const safeStorage = {
   get(key) { try { return window.localStorage.getItem(key); } catch { return null; } },
   set(key, value) { try { window.localStorage.setItem(key, value); } catch { /* storage blocked: preference not persisted */ } },
@@ -243,8 +242,6 @@ contactForm?.addEventListener('submit', (event) => {
     `${t('Nombre', 'Name')}: ${formData.get('name')}`,
     `${t('Marca y modelo', 'Make and model')}: ${formData.get('model') || t('No indicado', 'Not provided')}`,
     `${t('Problema', 'Issue')}: ${formData.get('message')}`,
-    t(`He leído y acepto la Política de privacidad (versión del ${PRIVACY_POLICY_VERSION}).`,
-      `I have read and accept the Privacy Policy (version dated ${PRIVACY_POLICY_VERSION}).`),
   ].filter(Boolean).join('\n');
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
